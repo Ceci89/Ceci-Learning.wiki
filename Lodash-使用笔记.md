@@ -10,3 +10,6 @@
 - [_.assign(object, [value])](https://lodash.com/docs/4.17.4#assign)
 
     把源对象(sources)的属性分配到目标对象(object)，源对象会从左往右地调用，后面对象的属性会覆盖前面的
+- [_.times(n, () => {}](https://lodash.com/docs/4.17.4#times)
+
+    循环，N为次数
