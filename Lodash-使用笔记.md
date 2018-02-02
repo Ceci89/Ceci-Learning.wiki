@@ -13,3 +13,14 @@
 - [_.times(n, () => {}](https://lodash.com/docs/4.17.4#times)
 
     循环，N为次数
+### 过滤相关的方法，find & filter & includes区别
+
+- [_.find(object,  {key:value} )](https://lodash.com/docs/4.17.4#find)
+   _.find(object, () => { return  ...});
+   _.find(object, 'key/value');
+
+   Returns注意！find 只返回#第一个#找到的值！找不到返回undefined.
+- [_.filter(object,  {key:value} )](https://lodash.com/docs/4.17.4#filter)
+   用法与find一致!Returns 返回的是全部找到的值！
+- [_.includes(object,  {key:value} )](https://lodash.com/docs/4.17.4#includes)
+   用法与find一致! Return 返回的是布尔值 true , false
