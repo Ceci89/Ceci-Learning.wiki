@@ -1,5 +1,3 @@
 ## 工具性文件
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Lodash 使用笔记](https://github.com/Ceci89/Ceci-Learning/wiki/Lodash-%E4%BD%BF%E7%94%A8%E7%AC%94%E8%AE%B0)
+ 
