@@ -16,11 +16,11 @@ router.get('/events',function(req,res,next){
 顺序将会是非常重要的，它们是被顺序调用的，因此这将定义中间件的优先级。
 例如通常”express.logger()”是您想最先调用的中间件，来记录所有的请求。
 ```javascript
-1 router.use(logger())；  
-2 router.use(express.static(__dirname + '/public'));  
-3 router.use(function(req,res){  
-4     res.send('Hello');  
-5 }); 
+router.use(logger())；  
+router.use(express.static(__dirname + '/public'));  
+router.use(function(req,res){  
+    res.send('Hello');  
+}); 
 
 
 ```
