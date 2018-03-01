@@ -28,3 +28,39 @@ var app = express();
     app.use('/api', exampleProxy);
     app.listen(3000);
 ```
+
+### 代替
+```javascript
+foo://example.com:8042/over/there?name=ferret#nose
+         \_/   \______________/\_________/ \_________/ \__/
+          |           |            |            |        |
+       scheme     authority       path        query   fragment
+```
+
+### http-proxy 事件
+在数据请求，返回 ，报错的时候处理的事件:
+- option.onError：函数，订阅http-proxy的error事件以进行自定义错误处理。
+```
+function onError(err, req, res) {
+    res.writeHead(500, {
+        'Content-Type': 'text/plain'
+    });
+    res.end('Something went wrong. And we are reporting a custom error message.');
+}
+```
+- option.onProxyRes：函数，订阅http-proxy的proxyRes事件。
+```
+function onProxyRes(proxyRes, req, res) {
+    proxyRes.headers['x-added'] = 'foobar';     // add new header to response 
+    delete proxyRes.headers['x-removed'];       // remove header from response 
+}
+
+```
+- option.onProxyReq：函数，订阅http-proxy的proxyReq事件。
+```
+function onProxyReq(proxyReq, req, res) {
+    // add custom header to request 
+    proxyReq.setHeader('x-added', 'foobar');
+    // or log the req 
+}
+```
