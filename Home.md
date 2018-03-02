@@ -1,5 +1,3 @@
-Welcome to the Ceci-Learning wiki!
-
 ## 工具性文件
 * [Lodash 使用笔记](https://github.com/Ceci89/Ceci-Learning/wiki/Lodash-%E4%BD%BF%E7%94%A8%E7%AC%94%E8%AE%B0)
 
@@ -12,3 +10,6 @@ Welcome to the Ceci-Learning wiki!
 
 ## Node
 * [Node-express 详解](https://github.com/Ceci89/Ceci-Learning/wiki/Node---Express-%E8%AF%A6%E8%A7%A3)
+
+## React
+* [redux 数据管理优化](https://github.com/Ceci89/Ceci-Learning/wiki/redux-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%BC%98%E5%8C%96)
