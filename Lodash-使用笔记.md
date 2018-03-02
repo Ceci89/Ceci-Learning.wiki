@@ -13,6 +13,20 @@
 - [_.times(n, () => {}](https://lodash.com/docs/4.17.4#times)
 
     循环，N为次数
+```javascript
+var array = [1];
+var other = _.concat(array, 2, [3], [[4]]);
+ 
+console.log(other);
+// => [1, 2, 3, [4]]
+ 
+console.log(array);
+// => [1]
+```
+- [_.concat(n, () => {}](https://lodash.com/docs/4.17.5#concat)
+
+    创建一个新的连接数组
+
 ### 过滤相关的方法，find & filter & includes区别
 
 - [_.find(object,  {key:value} )](https://lodash.com/docs/4.17.4#find)
