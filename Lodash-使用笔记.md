@@ -3,6 +3,9 @@
 - [_.isNil(value)](https://lodash.com/docs/4.17.4#isNil ( lodash/lodash#1364))
 
     判断是否是 undefined 或 null
+- [_.isEmpty(value)](https://lodash.com/docs/4.17.5#isEmpty)
+
+    判断object ? {} , array? []
 
 - [_.toString(value)](https://lodash.com/docs/4.17.4#toString)
 
