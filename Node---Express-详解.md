@@ -43,8 +43,9 @@ console.log("Please open http://localhost:8523" );
 ```
 ## 全局对象
 
-- *global 在浏览器 JavaScript 中，通常 window 是全局对象， 而 Node.js 中的全局对象是 global，所有全局变量（除了 global 本身以外）都是 global 对象的属性。
+- global 在浏览器 JavaScript 中，通常 window 是全局对象， 而 Node.js 中的全局对象是 global，所有全局变量（除了 global 本身以外）都是 global 对象的属性。
 - __filename "__filename" 表示当前正在执行的脚本的文件名。
 - __dirname "__dirname" 表示当前正在执行的脚本的文件名。
 - setTimeout(cb, ms) setTimeout() 只执行一次指定函数 ,clearTimeout(t)停止一个之前通过 setTimeout() 创建的定时器
 - setInterval(cb, ms) setInterval() 方法会不停地调用函数，直到 clearInterval() 被调用或窗口被关闭。
+- Process 属性 http://www.runoob.com/nodejs/nodejs-global-object.html
