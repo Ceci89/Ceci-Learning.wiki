@@ -24,3 +24,20 @@ router.use(function(req,res){
 
 
 ```
+
+下面是一个最简单server例子
+```
+import express from "express";//引入express
+
+const app = express();//定义一个application
+
+
+app.use(express.static('../public'));
+app.get('/', (req, res) => {//请求server时，response。‘/’是路由，require，response
+    res.send('Hello World');
+ })
+
+const server = app.listen(8523);//定义server 端口
+console.log("Please open http://localhost:8523" );
+
+```
