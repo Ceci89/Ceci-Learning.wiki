@@ -41,3 +41,6 @@ const server = app.listen(8523);//定义server 端口
 console.log("Please open http://localhost:8523" );
 
 ```
+## global
+
+在浏览器 JavaScript 中，通常 window 是全局对象， 而 Node.js 中的全局对象是 global，所有全局变量（除了 global 本身以外）都是 global 对象的属性。
