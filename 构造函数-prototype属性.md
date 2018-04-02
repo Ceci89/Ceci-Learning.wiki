@@ -31,3 +31,20 @@ var boy=new Person('keith',180);
  console.log(girl.name); //'rascal'
  console.log(boy.hobby===girl.hobby); //false
 ```
+3.prototype属性的作用
+为了解决构造函数的对象实例之间无法共享属性的缺点，js提供了prototype属性。
+
+```
+function Person(name,height){
+this.name=name;
+this.height=height;
+} 
+Person.prototype.hobby=function(){
+return 'watching movies';
+}
+var boy=new Person('keith',180);
+var girl=new Person('rascal',153); 
+console.log(boy.name); //'keith'
+console.log(girl.name); //'rascal'
+console.log(boy.hobby===girl.hobby); //true
+```
