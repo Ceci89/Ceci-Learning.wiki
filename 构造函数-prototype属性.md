@@ -48,3 +48,38 @@ console.log(boy.name); //'keith'
 console.log(girl.name); //'rascal'
 console.log(boy.hobby===girl.hobby); //true
 ```
+原型对象的作用，就是定义所有对象实例所共享的属性和方法。prototype，对于构造函数来说，它是一个属性；对于对象实例来说，它是一个原型对象。
+
+4.ES5-》ES6
+```
+//ES6
+
+class User {
+  constructor(firstName, lastName) {
+    this.firstName = firstName
+    this.lastName = lastName
+  }
+
+  fullName() {
+    return `${this.firstName} ${this.lastName}`
+  }
+}
+
+let user = new User('David', 'Chen')
+user.fullName()  // David Chen
+
+```
+以上的类定义语法非常直观，它跟以下的 ES5 语法是一个意思：
+
+```
+\\ES5
+function User(firstName, lastName) {
+  this.firstName = firstName
+  this.lastName = lastName
+}
+
+User.prototype.fullName = function() {
+  return '' + this.firstName + this.lastName
+}
+
+```
