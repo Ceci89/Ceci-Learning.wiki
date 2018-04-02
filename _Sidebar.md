@@ -9,7 +9,7 @@
 * [HTTP 路径大小写]()
 
 ## javaScript
-* [构造函数 prototype属性]()
+* [构造函数 prototype属性](https://github.com/Ceci89/Ceci-Learning/wiki/%E6%9E%84%E9%80%A0%E5%87%BD%E6%95%B0-prototype%E5%B1%9E%E6%80%A7)
 
 ## Node
 * [Node-express 详解](https://github.com/Ceci89/Ceci-Learning/wiki/Node---Express-%E8%AF%A6%E8%A7%A3)
